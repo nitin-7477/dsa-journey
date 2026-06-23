@@ -1,0 +1,8 @@
+# Build output
+solution
+*.o
+*.out
+*.exe
+
+.env
+.DS_Store

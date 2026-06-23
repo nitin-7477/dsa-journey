@@ -18,6 +18,14 @@ Use this file for quick reminders, cheat sheets, and things you want to remember
 
 ---
 
+## Basic Maths
+
+- `N / 10` removes the last digit
+- Digit count = `floor(log10(N)) + 1` (handle `N = 0` separately)
+- Use `abs(N)` when working with negative numbers
+
+---
+
 ## Arrays
 
 <!-- Notes after you start array problems -->

@@ -11,6 +11,7 @@ A structured repository to track my Data Structures & Algorithms learning — fr
 | Folder | What goes here |
 |--------|----------------|
 | [`patterns/`](patterns/) | Star & number patterns (nested loops) |
+| [`basic-maths/`](basic-maths/) | Digit math, primes, GCD, etc. |
 | [`arrays/`](arrays/) | Array problems |
 | [`strings/`](strings/) | String problems |
 | [`recursion/`](recursion/) | Recursion & backtracking |
@@ -33,6 +34,12 @@ g++ -o solution solution.cpp && ./solution
 | # | Problem | Difficulty | Status | Revision |
 |---|---------|------------|--------|----------|
 | 1 | [Solid Square (5×5)](patterns/01-solid-square/) | Easy | ✅ Done | — |
+| 2 | [Right Triangle](patterns/02-right-triangle/) | Easy | ✅ Done | — |
+
+### Basic Maths
+| # | Problem | Difficulty | Status | Revision |
+|---|---------|------------|--------|----------|
+| 1 | [Count Digits in a Number](basic-maths/01-count-digits/) | Easy | ✅ Done | — |
 
 ### Arrays
 | # | Problem | Platform | Difficulty | Status | Revision |
